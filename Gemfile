@@ -28,7 +28,7 @@ gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
 #Аутентификация 
-gem 'devise', '~> 4.8'
+gem 'devise', '~> 5.0'
 #Загузка файлов
 #gem 'carrierwave'
 #gem 'mini_magick'
