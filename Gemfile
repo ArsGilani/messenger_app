@@ -86,7 +86,7 @@ end
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
-  gem 'rack-mini-profiler', '~> 2.3'
+  gem 'rack-mini-profiler', '~> 4.0'
   gem 'listen', '~> 3.7'
   gem 'spring', '~> 4.0'
   gem 'spring-watcher-listen', '~> 2.0'
