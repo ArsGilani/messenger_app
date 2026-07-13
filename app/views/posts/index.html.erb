@@ -1,0 +1,26 @@
+<!-- app/views/posts/index.html.erb -->
+<h1>Лента</h1>
+
+<%= link_to 'Новый пост', new_post_path, class: 'btn btn-primary mb-3' %>
+
+<% @posts.each do |post| %>
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">
+        <%= link_to post.user.name, user_path(post.user) %>
+        <small class="text-muted"><%= time_ago_in_words(post.created_at) %></small>
+      </h5>
+      <p class="card-text"><%= post.content %></p>
+      
+      <div>
+        <%= link_to 'Комментарии', post_path(post), class: 'btn btn-sm btn-outline-secondary' %>
+        <%= link_to 'Редактировать', edit_post_path(post), class: 'btn btn-sm btn-outline-primary' if post.user == current_user %>
+        <%= link_to 'Удалить', post_path(post), method: :delete, 
+            data: { confirm: 'Удалить пост?' }, 
+            class: 'btn btn-sm btn-outline-danger' if post.user == current_user %>
+      </div>
+    </div>
+  </div>
+<% end %>
+
+<%= paginate @posts %>

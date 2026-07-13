@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Chat participants" %>
+
+<h1>Chat participants</h1>
+
+<div id="chat_participants">
+  <% @chat_participants.each do |chat_participant| %>
+    <%= render chat_participant %>
+    <p>
+      <%= link_to "Show this chat participant", chat_participant %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New chat participant", new_chat_participant_path %>

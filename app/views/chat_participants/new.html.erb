@@ -1,0 +1,11 @@
+<% content_for :title, "New chat participant" %>
+
+<h1>New chat participant</h1>
+
+<%= render "form", chat_participant: @chat_participant %>
+
+<br>
+
+<div>
+  <%= link_to "Back to chat participants", chat_participants_path %>
+</div>
