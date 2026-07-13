@@ -48,7 +48,7 @@ gem 'validates_timeliness'
 gem 'pg_search', '~> 2.3'
 
 # Для real-time (опционально)
-gem 'redis', '~> 4.5'
+gem 'redis', '~> 5.4'
 gem 'actioncable'
 gem 'marcel'
 
