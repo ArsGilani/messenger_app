@@ -35,7 +35,7 @@ gem 'devise', '~> 4.8'
 # Для видео
 #gem 'carrierwave-video', '~> 0.6'
 # Стили и интерфейс
-gem 'bootstrap', '~> 5.1.3'
+gem 'bootstrap', '~> 5.3.8'
 gem 'sassc-rails', '~> 2.1'
 gem 'font-awesome-rails', '~> 4.7'
 # Пагинация
